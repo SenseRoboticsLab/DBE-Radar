@@ -1,0 +1,11 @@
+<package format="2">
+  <name>gtsam_catkin</name>
+  <version>4.3.0</version>
+  <description>
+    Stand-in for rikba/gtsam_catkin, which clones GTSAM over ssh. The same GTSAM
+    commit is already installed in /usr/local by the Dockerfile.
+  </description>
+  <maintainer email="noreply@example.com">replication</maintainer>
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+</package>
